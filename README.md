@@ -15,7 +15,7 @@ A minimal, dark-themed personal landing page / digital résumé built with pure 
 ## Project Structure
 
 ```
-personal_website/
+2025-static-landing-page/
 ├── index.html          # Main HTML file
 ├── css/
 │   └── style.css       # All styles (dark theme, responsive)
